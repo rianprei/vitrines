@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="pt-BR" data-categoria="barbearia">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex">
+  <title>Studio John barber</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700&amp;family=DM+Sans:wght@400;700&amp;display=swap">
+  <style>
+    * { box-sizing: border-box; }
+    :root {
+      color-scheme: dark;
+      --fundo: #1b1714;
+      --painel: #2a231d;
+      --texto: #fcf4e8;
+      --secundario: #d8c9b8;
+      --destaque: #f0c47c;
+      --linha: #6d5946;
+      --botao: #25190e;
+    }
+    :root[data-categoria="salao"] {
+      color-scheme: light;
+      --fundo: #fff8f7;
+      --painel: #f6e3e7;
+      --texto: #34202a;
+      --secundario: #684653;
+      --destaque: #943b58;
+      --linha: #d5a7b6;
+      --botao: #fff8f7;
+    }
+    body {
+      margin: 0;
+      padding-bottom: calc(6rem + env(safe-area-inset-bottom));
+      background: var(--fundo);
+      color: var(--texto);
+      font: 1rem/1.6 'DM Sans', system-ui, sans-serif;
+      overflow-wrap: anywhere;
+    }
+    main, footer { width: min(100% - 2rem, 68rem); margin-inline: auto; }
+    h1, h2 { font-family: 'Bricolage Grotesque', system-ui, sans-serif; line-height: 1.04; }
+    h1 { font-size: clamp(2.4rem, 8vw, 5rem); margin: 0 0 .6rem; }
+    h2 { font-size: clamp(1.65rem, 4vw, 2.4rem); margin: 0 0 1rem; }
+    p { margin: 0; }
+    a { color: var(--destaque); text-underline-offset: .2em; }
+    a:focus-visible { outline: 3px solid var(--texto); outline-offset: 4px; }
+    .hero { margin-top: 1rem; background: var(--painel); border-radius: 1.25rem; overflow: hidden; }
+    .hero-texto { padding: clamp(1.5rem, 5vw, 4rem); align-self: center; }
+    .hero img { display: block; width: 100%; height: 15rem; object-fit: cover; }
+    .local, footer { color: var(--secundario); }
+    .nota { display: flex; flex-wrap: wrap; align-items: center; gap: .15rem .65rem; margin-top: 1rem; }
+    .estrelas { position: relative; color: var(--secundario); font: 1.25rem/1.2 system-ui, sans-serif; }
+    .estrelas span { position: absolute; left: 0; top: 0; overflow: hidden; color: var(--destaque); }
+    section { padding: 2rem .25rem; border-bottom: 1px solid var(--linha); }
+    .servicos { display: flex; flex-wrap: wrap; gap: .6rem; list-style: none; padding: 0; margin: 0; }
+    .servicos li { padding: .45rem .9rem; border: 1px solid var(--linha); border-radius: 2rem; }
+    .avaliacoes { display: grid; gap: .75rem; }
+    blockquote { margin: 0; padding: 1rem 1.2rem; background: var(--painel); border-left: 3px solid var(--destaque); }
+    .visita { display: grid; gap: 1.5rem; }
+    .horario { white-space: pre-line; margin-bottom: 1.5rem; }
+    address { font-style: normal; margin-bottom: .5rem; }
+    iframe { width: 100%; height: 18rem; border: 0; border-radius: .75rem; }
+    footer { padding-block: 1.25rem; font-size: .875rem; }
+    .agendar {
+      position: fixed;
+      z-index: 1;
+      inset: auto max(1rem, env(safe-area-inset-right)) calc(1rem + env(safe-area-inset-bottom)) max(1rem, env(safe-area-inset-left));
+      padding: .9rem 1.3rem;
+      border-radius: 2rem;
+      background: var(--destaque);
+      color: var(--botao);
+      box-shadow: 0 .25rem 1.5rem #0004;
+      text-align: center;
+      text-decoration: none;
+      font-weight: 700;
+    }
+    @media (min-width: 48rem) {
+      .hero { display: grid; grid-template-columns: 1.15fr 1fr; margin-top: 2rem; }
+      .hero img { height: 100%; min-height: 25rem; }
+      .avaliacoes { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      .visita { grid-template-columns: 1fr 1.5fr; }
+      .agendar { left: auto; min-width: 16rem; }
+    }
+</style>
+</head>
+<body>
+  <main>
+    <header class="hero">
+      <div class="hero-texto">
+        <h1>Studio John barber</h1>
+        <p class="local">Forquilhas, São José</p>
+        <p class="nota">
+          <span class="estrelas" aria-hidden="true">☆☆☆☆☆<span style="width: 100%">★★★★★</span></span>
+          <span><strong>5,0</strong> de 5 · 35 avaliações</span>
+        </p>
+      </div>
+      <img src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&amp;fit=crop&amp;w=1200&amp;q=85" alt="Foto ilustrativa de barbearia">
+    </header>
+    <section>
+      <h2>Serviços (exemplo)</h2>
+      <ul class="servicos"><li>Corte masculino</li><li>Barba</li><li>Acabamento</li></ul>
+    </section>
+    <section><h2>Avaliações</h2><div class="avaliacoes"><blockquote>Além de um ótimo profissional, está sempre divertindo os clientes com seus talentos &quot;Cantor, pescador, humorista e agora papai Noel&quot; kkk , Não é por nada que sou cliente fiel a 6 anos, Recomendo 👏 …</blockquote><blockquote>Saudade do meu barbeiro! O cara é excelente!</blockquote><blockquote>Os cara são fera! Barbeiro Jhon e o barbeiro Nicolas! Deixando geral 25 centavos mais bonito sempre 🤣 quase fazem milagres 💯🤌🏻 atendimento top e ambiente aconchegante 🙌🏻 …</blockquote></div></section>
+    <section class="visita">
+      <div>
+        <h2>Horário</h2>
+        <p class="horario">Seg: Fechado
+Ter: 09:00–20:00
+Qua: 09:00–20:00
+Qui: 09:00–20:00
+Sex: 09:00–20:00
+Sáb: 09:00–20:00
+Dom: Fechado</p>
+        <h2>Endereço</h2>
+        <address>Av. Ceniro Luiz Ribeiro Martins, 55 - Forquilhas, São José - SC, 88107-479</address>
+        <a href="https://www.google.com/maps/place/Studio+John+barber/data=!4m7!3m6!1s0x95274a313b542717:0x5eb32361171e6d54!8m2!3d-27.5766143!4d-48.6529998!16s%2Fg%2F11pz13bq2b!19sChIJFydUOzFKJ5URVG0eF2Ejs14?authuser=0&amp;hl=pt-BR&amp;g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&amp;rclk=1">Ver no Google Maps</a>
+      </div>
+      <iframe src="https://maps.google.com/maps?q=Av.+Ceniro+Luiz+Ribeiro+Martins%2C+55+-+Forquilhas%2C+S%C3%A3o+Jos%C3%A9+-+SC%2C+88107-479&amp;output=embed" title="Endereço no Google Maps" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+    </section>
+  </main>
+  <footer>Demonstração criada por Rian — fotos ilustrativas — site não oficial</footer>
+  <a class="agendar" href="https://wa.me/5548991836572?text=Ol%C3%A1%21+Gostaria+de+agendar+um+hor%C3%A1rio+em+Studio+John+barber.">Agendar no WhatsApp</a>
+</body>
+</html>
